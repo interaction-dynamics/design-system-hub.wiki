@@ -1,6 +1,12 @@
-The `design-system-manager` (renaming is progress) is a solution to better create design systems and it is built in public. 
+The `design-system-manager` (better name is progress) is a tool to better create design systems and it is built in public.
+
+## Build in public
 
 This wiki is about documenting all this process of building a new web app in public. You will discover in this wiki everything about this process: the intermediate steps, the successes, the failures and the roadmap of the project.
+
+## Concept
+
+Right now the maintenance of design system is really heavy since current tools are not synchronized enough and there are no good solutions on the engineering side. The concept of this new tool is too facilitate the synchronization between design and code and replace [Storybook](https://storybook.js.org/)
 
 ## Organization
 
