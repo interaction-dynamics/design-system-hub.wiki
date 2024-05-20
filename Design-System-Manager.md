@@ -1,5 +1,3 @@
-# Welcome to the design-system-manager wiki!
-
 The project `design-system-manager` is being built in public. You will discover in this wiki everything about this process, about the intermediate steps, the successes, the failure and the roadmap of this project.
 
 Since building a software is not a linear process, the resouces of this projects are accessible through 2 ways:
