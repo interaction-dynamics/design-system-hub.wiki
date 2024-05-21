@@ -1,14 +1,14 @@
 The `design-system-manager` (better name is progress) is a tool to better create design systems and it is built in public.
 
-## Build in public
+## Build in public 📢
 
 This wiki is about documenting all this process of building a new web app in public. You will discover in this wiki everything about this process: the intermediate steps, the successes, the failures and the roadmap of the project.
 
-## Concept
+## Concept 🔍
 
 Right now the maintenance of design system is really heavy since current tools are not synchronized enough and there are no good solutions on the engineering side. The concept of this new tool is too facilitate the synchronization between design and code and replace [Storybook](https://storybook.js.org/)
 
-## Organization
+## Organization 🗂️
 
 Since designing and building a software is not a linear process, the resources of this projects are accessible through 2 ways:
 - chronologically with the [Daily logs](Daily-Logs)
@@ -16,7 +16,7 @@ Since designing and building a software is not a linear process, the resources o
 
 Depending on the way you want to access the information you can choose or another.
 
-## Contributing 
+## Contributing ✍️
 
 This project also wants to be a solution for the community so feel free to give your opinion:
 - in the [discussions](https://github.com/interaction-dynamics/design-system-manager/discussions) (btw we have a first discussion about a new topic so feel free to suggest new names).
