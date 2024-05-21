@@ -6,7 +6,7 @@ This wiki is about documenting all this process of building a new web app in pub
 
 To stay informed, you can also subscribe to the 
 
-In addition of this wiki, we will also publish the progress in [medium articles](https://medium.com/interaction-dynamics), [linkedin posts](https://www.linkedin.com/in/thibault-friedrich/) and [a 2-weeks newsletter](https://mailchi.mp/f0751a8e3fa4/design-system-manager). So feel free to subscribe to these media if you want to be part of the story
+In addition of this wiki, we will also publish the progress in [medium articles](https://medium.com/interaction-dynamics), [linkedin posts](https://www.linkedin.com/in/thibault-friedrich/) and a [2-weeks newsletter](https://mailchi.mp/f0751a8e3fa4/design-system-manager). So feel free to subscribe to these media if you want to be part of the story
 
 ## Concept 🔍
 
