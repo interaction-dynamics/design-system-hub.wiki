@@ -4,7 +4,9 @@ The `design-system-manager` (better name is progress) is a tool to better create
 
 This wiki is about documenting all this process of building a new web app in public. You will discover in this wiki everything about this process: the intermediate steps, the successes, the failures and the roadmap of the project.
 
-To stay informed, you can also subscribe to the [2-weeks newsletter](https://mailchi.mp/f0751a8e3fa4/design-system-manager).
+To stay informed, you can also subscribe to the 
+
+In addition of this wiki, we will also publish [medium articles](https://medium.com/interaction-dynamics), [linkedin posts](https://www.linkedin.com/in/thibault-friedrich/) and [a 2-weeks newsletter](https://mailchi.mp/f0751a8e3fa4/design-system-manager). So feel free to subscribe to these media.
 
 ## Concept 🔍
 
