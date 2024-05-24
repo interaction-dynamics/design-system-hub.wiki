@@ -1,4 +1,4 @@
-The `design-system-manager` (better name is progress) is a tool to better create design systems and it is built in public.
+The `design-system-manager` (better name is progress) is the only solution to maintain your design system that is developer-friendly AND designer-friendly. It is also built in public.
 
 ## Build in public 📢
 
