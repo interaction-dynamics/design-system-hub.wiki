@@ -17,6 +17,8 @@ So feel free to subscribe to these media if you want to be part of the story. Yo
 
 Right now the maintenance of design system is really heavy since current tools are not synchronized enough and there are no good solutions on the engineering side. The concept of this new tool is too facilitate the synchronization between design and code and replace [Storybook](https://storybook.js.org/).
 
+You can check the concept with more details [there](Concept) 
+
 ## Roadmap 📍
 
 You can check the roadmap [there](https://github.com/orgs/interaction-dynamics/projects/10/views/1). Feel free to suggest enhancements.
