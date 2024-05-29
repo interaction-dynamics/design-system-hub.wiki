@@ -6,4 +6,8 @@ This is the list of the tools and websites I am using to implement my solutions.
 - VS Code
 - Github Copilot
 
+> For specific technologies, you can also check this [README.md](https://github.com/interaction-dynamics/design-system-manager/blob/master/packages/documentation-portal/README.md)
+
 ## Deployment
+
+- Vercel
