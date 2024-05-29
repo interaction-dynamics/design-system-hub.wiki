@@ -4,8 +4,6 @@ The `design-system-manager` (better name is progress) is the only solution to ma
 
 This wiki is about documenting all this process of building a new web app in public. You will discover in this wiki everything about this process: the intermediate steps, the successes, the failures and the roadmap of the project.
 
-To stay informed, you can also subscribe to the 
-
 In addition of this wiki, we will also publish the progress in multiple formats:
 - [medium articles](https://medium.com/@thibault-friedrich/list/design-system-manager-840fa6a626f3)
 - [linkedin posts](https://www.linkedin.com/in/thibault-friedrich/) 
@@ -17,7 +15,7 @@ So feel free to subscribe to these media if you want to be part of the story. Yo
 
 Right now the maintenance of design system is really heavy since current tools are not synchronized enough and there are no good solutions on the engineering side. The concept of this new tool is too facilitate the synchronization between design and code and replace [Storybook](https://storybook.js.org/).
 
-You can check the concept with more details [there](Concept) 
+You can check the concept with more details [there](Concept). 
 
 ## Roadmap 📍
 
