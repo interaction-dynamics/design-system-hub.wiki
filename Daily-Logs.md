@@ -1,5 +1,26 @@
 Logs on the changes day by day. The goal is to describe the process of building a software.
 
+## May 25 
+
+- 🗂️ Organized the technical ideas and prioritized
+  - Will start with Figma and React only
+  - 3 MUST tools to implement: a documentation portal, a cli to extract the components from the code, a figma integration to extract the components from figma
+  - 2 MAY tools: a VS code extension, a Figma plugin
+- 🏃‍♂️‍➡️ Started the documentation portal, details there ➡️
+
+## May 23
+
+- 🧪 Tried storybook plugins, figma plugins and alternatives
+- 🧠 Brainstormed solutions
+
+## May 22
+
+- 🔎 Read everything about Design System online 
+  - searched on google, reddit, product hunt, x.com, spotify, linkedin with main words "Design System"
+  - found similar concepts to search like "Component library"
+  - read trustful sources like figma courses, Nngroup
+  - results there ➡️
+
 ## May 20
 
 - ✅ Initialization of the wiki
