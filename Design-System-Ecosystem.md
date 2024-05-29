@@ -13,7 +13,7 @@ This page contains all the information we could gather about Design systems
 	- elevation
 	- iconography
 	- spatial systems
-	- ~~patterns~~
+	- patterns
 - Documentation
 	- on canvas
 	- figma description
