@@ -22,7 +22,7 @@ Logs on the changes day by day. The goal is to describe the process of building 
 ## May 23
 
 - 🧪 Tried storybook plugins, figma plugins and alternatives
-- 🧠 Brainstormed solutions
+- 🧠 Brainstormed solutions [here](https://www.figma.com/board/flarUXiUjbvSbrnsKqv7Gh/Brainstorming?node-id=12%3A655&t=TCGJ8XRFhzfmlaVr-1).
 
 ## May 22
 
