@@ -1,0 +1,58 @@
+This page contains all the information we could gather about Design systems
+
+## Figma
+
+- [Figma courses](https://help.figma.com/hc/en-us/sections/14548397990423-Course-Introduction-to-design-systems)
+- [Figma and Storybook](https://help.figma.com/hc/en-us/articles/360045003494-Storybook-and-Figma)
+- [Figma for VS Code](https://help.figma.com/hc/en-us/articles/15023121296151-Figma-for-VS-Code)
+- [Figma tokens](https://triangle-enforce-323922.framer.app/)
+- [Chromatic in Figma](https://www.figma.com/community/plugin/1056265616080331589/storybook-connect) (required to link storybook to figma)
+- [List of design systems in figma](https://www.figma.com/community/category/design-systems)
+
+## Examples of design systems
+
+- https://atlassian.design/
+- https://m3.material.io/
+- https://design.wonderflow.ai/
+- https://polaris.shopify.com/
+- https://developer.apple.com/design/
+- https://www.mongodb.design/
+- https://baseweb.design/
+- https://ux.mailchimp.com/
+- https://www.lightningdesignsystem.com/
+
+## Social medias and articles
+
+- https://www.nngroup.com/articles/design-systems-101/
+- https://www.nngroup.com/articles/design-systems-vs-style-guides/
+- https://www.uxpin.com/studio/blog/design-system-governance/
+- https://kyleshevlin.com/design-system-retrospective/
+- https://medium.com/@janverardian/10-things-no-one-told-me-about-design-systems-803ab778193e
+
+## Solutions to maintain design systems
+
+- https://www.uxpin.com
+- https://zeroheight.com/
+- https://flareum.io/
+- https://www.supernova.io/
+
+## For developers
+
+### Solutions
+
+- [Storybook](https://storybook.js.org/)
+- [Histoire.dev](https://histoire.dev/) not for React 🤷‍♂️
+- [Ladle](https://github.com/tajo/ladle) ugly 🤮 
+- [Cosmos](https://reactcosmos.org/) storybook like, doesn't help for synchronization
+- [Vitebook](https://github.com/vitebook/vitebook) archived
+- [Vessel](https://github.com/vessel-js/vessel) not maintained
+- [InVision Design System Manager](https://www.producthunt.com/products/invision#invision-design-system-manager) but InVision is closing
+
+### Methods
+
+- [Use eslint to enforce Design System](https://backlight.dev/blog/best-practices-w-eslint-part-1)
+
+
+
+
+
