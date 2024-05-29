@@ -6,7 +6,7 @@ Logs on the changes day by day. The goal is to describe the process of building 
   - Will start with Figma and React only
   - 3 MUST tools to implement: a documentation portal, a cli to extract the components from the code, a figma integration to extract the components from figma
   - 2 MAY tools: a VS code extension, a Figma plugin
-- 🏃‍♂️‍➡️ Started the documentation portal, details there ➡️
+- 🏃‍♂️‍➡️ Started coding the documentation portal, details there ➡️
 
 ## May 23
 
