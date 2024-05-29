@@ -25,7 +25,7 @@ Logs on the changes day by day. The goal is to describe the process of building 
 
 ## May 22
 
-- 🔎 Read everything about Design System online 
+- 🔎 Read a lot about Design System online 
   - searched on google, reddit, product hunt, x.com, spotify, linkedin with main words "Design System"
   - found similar concepts to search like "Component library"
   - read trustful sources like figma courses, Nngroup
