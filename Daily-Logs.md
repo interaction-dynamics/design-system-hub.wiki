@@ -9,6 +9,7 @@ Logs on the changes day by day. The goal is to describe the process of building 
 
 - 🧾 First Proof of concept for the documentation portal, running only in local
 - 📄 Added documentation in the repository
+- ✒️ Created a [Figma file](https://www.figma.com/community/file/1377761305114200026/example-design-system-with-variants) to test the proof of concept.
 
 ## May 25 
 
