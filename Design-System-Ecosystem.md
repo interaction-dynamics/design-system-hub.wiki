@@ -1,5 +1,29 @@
 This page contains all the information we could gather about Design systems
 
+## What is a Design System:
+
+- Principles
+	- characteristic
+	- understanding how it impacts customer's experience and contribute to business goals
+	- clear examples
+- Foundations
+	- accessibility
+	- typography
+	- colors
+	- elevation
+	- iconography
+	- spatial systems
+	- ~~patterns~~
+- Documentation
+	- on canvas
+	- figma description
+	- naming/structure
+	- written article and guides
+	- dedicated websites and tools
+- Processes
+
+
+
 ## Figma
 
 - [Figma courses](https://help.figma.com/hc/en-us/sections/14548397990423-Course-Introduction-to-design-systems)
