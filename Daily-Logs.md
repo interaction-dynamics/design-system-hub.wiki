@@ -19,7 +19,7 @@ Logs on the changes day by day. The goal is to describe the process of building 
   - searched on google, reddit, product hunt, x.com, spotify, linkedin with main words "Design System"
   - found similar concepts to search like "Component library"
   - read trustful sources like figma courses, Nngroup
-  - results there ➡️
+  - results there ➡️ [Design System Ecosystem](Design-System-Ecosystem)
 
 ## May 20
 
