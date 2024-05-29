@@ -1,5 +1,15 @@
 Logs on the changes day by day. The goal is to describe the process of building a software.
 
+## May 29
+
+- 🧹 Rewrote documentation portal to use clean architecture
+- 📢 Deployed on vercel
+
+## May 26
+
+- 🧾 First Proof of concept for the documentation portal, running only in local
+- 📄 Added documentation in the repository
+
 ## May 25 
 
 - 🗂️ Organized the technical ideas and prioritized
