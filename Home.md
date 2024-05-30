@@ -8,6 +8,7 @@ In addition of this wiki, we will also publish the progress in multiple formats:
 - [medium articles](https://medium.com/@thibault-friedrich/list/design-system-manager-840fa6a626f3)
 - [linkedin posts](https://www.linkedin.com/in/thibault-friedrich/) 
 - [x.com](https://x.com/R_Thibault_Oliw)
+- [instagram](https://www.instagram.com/interaction_dynamics)
 
 So feel free to subscribe to these media if you want to be part of the story. You can also watch this repository.
 
