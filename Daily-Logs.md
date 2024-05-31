@@ -34,4 +34,5 @@ Logs on the changes day by day. The goal is to describe the process of building 
 
 ## May 20
 
-- ✅ Initialization of the wiki
+- ✅ Initialization of the wiki for the documentation
+- ✅ Initialization of github projects and Apple reminder for tasks 
