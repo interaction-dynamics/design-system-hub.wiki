@@ -23,7 +23,6 @@ Some information comes from the brainstorming accessible [here](https://www.figm
 
 I added a mockup
 
-![image](https://github.com/interaction-dynamics/design-system-manager/assets/4005226/d55ecb46-c94d-4fdf-b972-11142bd7552f)
-
+![image](https://github.com/interaction-dynamics/design-system-manager/assets/4005226/5eabdbe1-ffbf-448a-b23a-3cd8fe671c9d)
 
 
