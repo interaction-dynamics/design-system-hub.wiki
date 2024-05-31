@@ -9,6 +9,7 @@ In addition of this wiki, we will also publish the progress in multiple formats:
 - [linkedin posts](https://www.linkedin.com/in/thibault-friedrich/) 
 - [x.com](https://x.com/R_Thibault_Oliw)
 - [instagram](https://www.instagram.com/interaction_dynamics)
+- [threads](https://www.threads.net/@interaction_dynamics)
 
 So feel free to subscribe to these media if you want to be part of the story. You can also watch this repository.
 
