@@ -2,10 +2,9 @@ When I create a new project, I start with defining honest and simple goals. It h
 
 The goals of this project are:
 
-- MUST be a simpler way to maintain Design System
+- MUST deliver an open-source solution that is simpler way to maintain Design System
 - MUST be easier than Storybook
-- MUST improve knowledge on [figma](https://www.figma.com/) and [storybook](https://storybook.js.org/), design system
+- MUST improve knowledge on [figma](https://www.figma.com/), [storybook](https://storybook.js.org/) and design systems
 - MUST improve my implication in open source projects
+- SHOULD more integrated to the design workflow (figma, VS Code) than existing solutions
 - MAY be able to make money 
-- SHOULD simpler, easier to use
-- SHOULD more integrated to the design workflow (figma)
