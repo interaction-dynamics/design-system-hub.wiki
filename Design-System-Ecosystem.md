@@ -53,6 +53,7 @@ This page contains all the information we could gather about Design systems
 - https://kyleshevlin.com/design-system-retrospective/
 - https://medium.com/@janverardian/10-things-no-one-told-me-about-design-systems-803ab778193e
 - [Spotify podcast](https://open.spotify.com/show/28xhhTu1iLh8FLmaV0rRUz?si=879b9188a71c4ecd)
+- https://www.reddit.com/r/DesignSystems/
 
 ## Solutions to maintain design systems
 
