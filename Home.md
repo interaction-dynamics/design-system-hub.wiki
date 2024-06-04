@@ -17,7 +17,7 @@ So feel free to subscribe to these media if you want to be part of the story. Yo
 
 Right now the maintenance of design system is really heavy since current tools are not synchronized enough and there are no good solutions on the engineering side. The concept of this new tool is too facilitate the synchronization between design and code and replace [Storybook](https://storybook.js.org/).
 
-You can check the concept with more details [there](Concept). 
+You can check the concept with more details there: [[Concept]]
 
 ## Roadmap 📍
 
@@ -26,8 +26,10 @@ You can check the roadmap [there](https://github.com/orgs/interaction-dynamics/p
 ## Organization 🗂️
 
 Since designing and building a software is not a linear process, the resources of this projects are accessible through 2 ways:
-- chronologically with the [Daily logs](Daily-Logs)
-- by topic: check the folder architecture on the right
+- chronologically with the [[Daily Logs]]
+- by topic: 
+  - [[Design System Ecosystem]]
+
 
 Depending on the way you want to access the information you can choose or another.
 
