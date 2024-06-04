@@ -1,5 +1,10 @@
 Logs on the changes day by day. The goal is to describe the process of building a software.
 
+## June 4
+
+- Finalize nice CLI ui
+- Add CI tests
+
 ## June 3
 
 - 100% tests passing with typescript compiler API
