@@ -29,6 +29,7 @@ Since designing and building a software is not a linear process, the resources o
 - chronologically with the [[Daily Logs]]
 - by topic: 
   - [[Design System Ecosystem]]
+  - [[Typescript AST]]
 
 
 Depending on the way you want to access the information you can choose or another.
