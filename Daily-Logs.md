@@ -16,6 +16,7 @@ Logs on the changes day by day. The goal is to describe the process of building 
 - Initialize second project in the mono-repo: `node-cli`. It will find the React components in a repository
 - Implementation following TDD
 - First components detected
+- Setup examples projects for tests
 
 ## May 29
 
