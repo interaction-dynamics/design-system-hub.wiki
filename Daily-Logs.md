@@ -1,5 +1,22 @@
 Logs on the changes day by day. The goal is to describe the process of building a software.
 
+## June 3
+
+- 100% tests passing with typescript compiler API
+- Setup nice CLI UI
+
+
+## June 2
+
+- Replace [typescript-parser](https://github.com/buehler/node-typescript-parser) with [typescript compiler API](https://github.com/microsoft/TypeScript/wiki/Using-the-Compiler-API). It is more complicated but more powerful
+
+
+## June 1
+
+- Initialize second project in the mono-repo: `node-cli`. It will find the React components in a repository
+- Implementation following TDD
+- First components detected
+
 ## May 29
 
 - 🧹 Rewrote documentation portal to use clean architecture
