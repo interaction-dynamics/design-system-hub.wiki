@@ -1,5 +1,31 @@
 Logs on the changes day by day. The goal is to describe the process of building a software.
 
+## June 12
+
+- Reimplement figma synchronization 
+
+## June 11
+
+- Add system of flags
+
+## June 10
+
+- Render the props in the documentation portal
+- Add system of links
+
+## June 9
+
+- Add an API to be able to upload the components from the CLI to the database
+- Add a system of API tokens to add a minimum security
+
+## June 6
+
+- Too sick to do anything 🤧
+
+## June 5
+
+- Modelize the code with entities and business rules in the documentation portal and the database
+
 ## June 4
 
 - Finalize nice CLI ui
