@@ -6,7 +6,7 @@ Logs on the changes day by day. The goal is to describe the process of building 
 
 ## June 11
 
-- Add system of flags
+- Add system of flags (design missing, deprecated, etc)
 
 ## June 10
 
