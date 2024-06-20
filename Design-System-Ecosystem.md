@@ -22,6 +22,9 @@ This page contains all the information we could gather about Design systems
 	- dedicated websites and tools
 - Processes
 
+## Definition of Design System
+
+- https://www.invisionapp.com/inside-design/guide-to-design-systems/
 
 
 ## Figma
