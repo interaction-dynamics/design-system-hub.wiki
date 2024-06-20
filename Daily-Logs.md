@@ -1,5 +1,18 @@
 Logs on the changes day by day. The goal is to describe the process of building a software.
 
+## June 20
+
+- Added foundations and principles in the UI
+
+## June 19
+
+- Implementation of the animations of the landing page
+
+## June 17
+
+- Brainstormed the landing page
+- First architecture of the landing page
+
 ## June 12
 
 - Reimplement figma synchronization 
