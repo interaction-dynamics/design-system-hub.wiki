@@ -1,5 +1,9 @@
 Logs on the changes day by day. The goal is to describe the process of building a software.
 
+## June 21
+
+- Investigating the Figma style API
+
 ## June 20
 
 - Added foundations and principles in the UI
