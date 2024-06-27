@@ -1,5 +1,18 @@
 Logs on the changes day by day. The goal is to describe the process of building a software.
 
+## June 25
+
+- Redesign the colors page
+- Add socials in the footer
+
+## June 24
+
+- Add typography, spacing and elevation
+
+## June 23
+
+- First implementation of the colors
+
 ## June 21
 
 - Investigating the Figma style API
