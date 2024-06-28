@@ -1,5 +1,13 @@
 Logs on the changes day by day. The goal is to describe the process of building a software.
 
+## June 28
+
+- Figma app
+
+## June 27
+
+- fix UI styles
+
 ## June 25
 
 - Redesign the colors page
