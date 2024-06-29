@@ -3,6 +3,7 @@ Logs on the changes day by day. The goal is to describe the process of building 
 ## June 28
 
 - [Figma app](https://www.figma.com/developers/api#register-oauth2)
+- created dedicated Figma app: https://www.figma.com/developers/apps
 
 ## June 27
 
