@@ -1,5 +1,13 @@
 Logs on the changes day by day. The goal is to describe the process of building a software.
 
+## July 2
+
+- add authentication
+
+## June 30
+
+- form to initalize design system with figma
+
 ## June 28
 
 - [Figma app](https://www.figma.com/developers/api#register-oauth2)
