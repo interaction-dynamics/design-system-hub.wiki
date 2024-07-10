@@ -22,11 +22,6 @@ This page contains all the information we could gather about Design systems
 	- dedicated websites and tools
 - Processes
 
-## Definition of Design System
-
-- https://www.invisionapp.com/inside-design/guide-to-design-systems/
-
-
 ## Figma
 
 - [Figma courses](https://help.figma.com/hc/en-us/sections/14548397990423-Course-Introduction-to-design-systems)
@@ -35,6 +30,12 @@ This page contains all the information we could gather about Design systems
 - [Figma tokens](https://triangle-enforce-323922.framer.app/)
 - [Chromatic in Figma](https://www.figma.com/community/plugin/1056265616080331589/storybook-connect) (required to link storybook to figma)
 - [List of design systems in figma](https://www.figma.com/community/category/design-systems)
+
+## Invision
+
+- https://www.invisionapp.com/inside-design/introducing-design-systems-handbook/
+- https://www.invisionapp.com/inside-design/guide-to-design-systems/
+
 
 ## Examples of design systems
 
@@ -47,6 +48,7 @@ This page contains all the information we could gather about Design systems
 - https://baseweb.design/
 - https://ux.mailchimp.com/
 - https://www.lightningdesignsystem.com/
+- https://designsystemsrepo.com/
 
 ## Social medias and articles
 
@@ -79,7 +81,7 @@ This page contains all the information we could gather about Design systems
 ## Methods
 
 - [Use eslint to enforce Design System](https://backlight.dev/blog/best-practices-w-eslint-part-1)
-
+- [How to created Design System](https://www.uxpin.com/create-design-system-guide)
 
 
 
