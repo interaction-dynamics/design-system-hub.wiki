@@ -1,5 +1,13 @@
 Logs on the changes day by day. The goal is to describe the process of building a software.
 
+## July 9
+
+- generate token to connect the CLI
+
+## July 4
+
+- add dashboard to visualize existing design systems
+
 ## July 2
 
 - add authentication
