@@ -1,5 +1,21 @@
 Logs on the changes day by day. The goal is to describe the process of building a software.
 
+## July 30
+
+- add welcome page
+
+## July 27
+
+- force synchronization (figma + generate new code token)
+
+## July 26
+
+- delete design system
+
+## July 25
+
+- add github and google app for authentication in prod
+
 ## July 9
 
 - generate token to connect the CLI
