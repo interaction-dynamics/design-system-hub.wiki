@@ -1,8 +1,16 @@
 Logs on the changes day by day. The goal is to describe the process of building a software.
 
+## Aug 6 
+
+- add design tokens
+
+## Aug 1
+
+- add principles
+
 ## July 30
 
-- add welcome page
+- add welcome page when a user just signed up
 
 ## July 27
 
