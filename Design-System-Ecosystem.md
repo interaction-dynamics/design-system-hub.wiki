@@ -22,6 +22,8 @@ This page contains all the information we could gather about Design systems
 	- dedicated websites and tools
 - Processes
 
+Design system architecture inspired from [Figma courses](https://help.figma.com/hc/en-us/articles/14552740206743-Lesson-2-Define-your-design-system).
+
 ## Figma
 
 - [Figma courses](https://help.figma.com/hc/en-us/sections/14548397990423-Course-Introduction-to-design-systems)
