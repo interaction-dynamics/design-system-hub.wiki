@@ -1,4 +1,4 @@
-The `design-system-manager` (better name is progress) is the only solution to maintain your design system that is developer-friendly AND designer-friendly. It is also built in public.
+The `design-system-hub`  is the only solution to maintain your design system that is developer-friendly AND designer-friendly. It is also built in public.
 
 ## Build in public 📢
 
@@ -37,6 +37,6 @@ Depending on the way you want to access the information you can choose or anothe
 ## Contributing ✍️
 
 This project also wants to be a solution for the community so feel free to give your opinion:
-- in the [discussions](https://github.com/interaction-dynamics/design-system-manager/discussions) (btw we have a first discussion about a new topic so feel free to suggest new names).
-- by creating or commenting [issues](https://github.com/interaction-dynamics/design-system-manager/issues) with ideas, bugs
+- in the [discussions](https://github.com/interaction-dynamics/design-system-hub/discussions) (btw we have a first discussion about a new topic so feel free to suggest new names).
+- by creating or commenting [issues](https://github.com/interaction-dynamics/design-system-hu/issues) with ideas, bugs
 - by pushing PRs 
