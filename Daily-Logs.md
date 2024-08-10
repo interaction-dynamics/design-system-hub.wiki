@@ -1,5 +1,9 @@
 Logs on the changes day by day. The goal is to describe the process of building a software.
 
+## Aug 10
+
+- publish `@design-system-hub/tailwind`
+
 ## Aug 6 
 
 - add design tokens
