@@ -1,5 +1,10 @@
 Logs on the changes day by day. The goal is to describe the process of building a software.
 
+## Sep 20
+
+- decided to delay the design token management system (maybe for version 2.0)
+- will focus on having a offline version of the designSystemHub to facilitate the comparison with storybook
+
 ## Aug 10
 
 - publish `@design-system-hub/tailwind`
