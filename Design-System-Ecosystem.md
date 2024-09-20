@@ -64,17 +64,20 @@ Design system architecture inspired from [Figma courses](https://help.figma.com/
 
 ## Solutions to maintain design systems
 
-- https://tokens.studio/studio
-- https://www.uxpin.com
-- https://zeroheight.com/
-- https://flareum.io/
-- https://www.supernova.io/
+For developers:
 - [Storybook](https://storybook.js.org/)
 - [Histoire.dev](https://histoire.dev/) not for React 🤷‍♂️
 - [Ladle](https://github.com/tajo/ladle) ugly 🤮 
 - [Cosmos](https://reactcosmos.org/) storybook like, doesn't help for synchronization
 - [Vitebook](https://github.com/vitebook/vitebook) archived
 - [Vessel](https://github.com/vessel-js/vessel) not maintained
+
+Others:
+- https://tokens.studio/studio
+- https://www.uxpin.com
+- https://zeroheight.com/
+- https://flareum.io/
+- https://www.supernova.io/
 - [InVision Design System Manager](https://www.producthunt.com/products/invision#invision-design-system-manager) but InVision is closing
 - https://zeplin.io/why-zeplin/dev-mode-alternative/
 - https://stackblitz.com/
