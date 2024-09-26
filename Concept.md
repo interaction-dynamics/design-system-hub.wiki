@@ -1,6 +1,4 @@
-This page describes the concept of the Design System Manager.
-
-> The name "Design System Manager" is temporary. There is an [open discussion](https://github.com/interaction-dynamics/design-system-manager/discussions/4) to find a better name. Feel free to contribute and give your ideas.
+This page describes the concept of the Design System Hub.
 
 Some information comes from the brainstorming accessible [here](https://www.figma.com/board/flarUXiUjbvSbrnsKqv7Gh/Brainstorming?node-id=12%3A655&t=TCGJ8XRFhzfmlaVr-1).
 
