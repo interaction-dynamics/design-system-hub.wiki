@@ -1,5 +1,9 @@
 Logs on the changes day by day. The goal is to describe the process of building a software.
 
+## Sept 27
+
+- prepare for [Hacktoberfest](https://hacktoberfest.com/)
+
 ## Sep 20
 
 - decided to delay the design token management system (maybe for version 2.0)
